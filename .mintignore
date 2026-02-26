@@ -1,0 +1,70 @@
+# =============================================================
+# Mintlify ignore file
+# Mintlify processes ALL .md/.mdx files in the repo.
+# Files with MDX-incompatible content (unescaped { }, invalid
+# JSX, etc.) will crash the entire build. We exclude everything
+# that isn't needed for the docs site.
+# =============================================================
+
+# --- Non-content directories ---
+docusaurus/
+docs/
+html/
+scripts/
+preview/
+images/
+screenshots/
+.venv/
+.github/
+.cursor/
+
+# --- Unconverted/original articles ---
+articles/intercom-originals/
+articles/intercom-converted/
+
+# --- Ignore ALL salesforce articles by default ---
+articles/salesforce/**/*.mdx
+articles/salesforce/**/*.md
+
+# --- Whitelist: navigation pages (feature descriptions) ---
+!articles/salesforce/feature-description/Elation-EHR-Quick-Start-Training-Resources.mdx
+!articles/salesforce/feature-description/Blue-Navigation-Bar.mdx
+!articles/salesforce/feature-description/elation-go-the-mobile-app-for-practices.mdx
+!articles/salesforce/feature-description/Elation-Note.mdx
+!articles/salesforce/feature-description/21st-Century-Cures-Act-and-Elation-EHR.mdx
+!articles/salesforce/feature-description/Elation-Telehealth-powered-by-Zoom.mdx
+!articles/salesforce/feature-description/Immunization-Registry-Interface-Introduction.mdx
+
+# --- Whitelist: navigation pages (how-to articles) ---
+!articles/salesforce/how-to/administrative-training-series---individual-videos.mdx
+!articles/salesforce/how-to/clinical-training-series---individual-videos.mdx
+!articles/salesforce/how-to/Patient-Chart-Guide-Searching-for-patient-charts.mdx
+!articles/salesforce/how-to/Patient-Chart-Guide-Creating-a-new-patient-chart.mdx
+!articles/salesforce/how-to/Patient-Demographics-Guide.mdx
+!articles/salesforce/how-to/clinical-profile-record-patient-medical-history.mdx
+!articles/salesforce/how-to/Patient-Forms-Guide.mdx
+!articles/salesforce/how-to/Best-practices-for-documenting-a-patient-encounter.mdx
+!articles/salesforce/how-to/Note-Assist-Guide-Using-Note-Assist.mdx
+!articles/salesforce/how-to/elation-visit-note-templates.mdx
+!articles/salesforce/how-to/managing-electronic-prescriptions.mdx
+!articles/salesforce/how-to/how-to-complete-the-epcs-sign-up-process.mdx
+!articles/salesforce/how-to/medication-history.mdx
+!articles/salesforce/how-to/how-to-use-elation-calendar.mdx
+!articles/salesforce/how-to/calendar-and-booking-settings.mdx
+!articles/salesforce/how-to/appointment-reminders.mdx
+!articles/salesforce/how-to/Billing-Guide-Frequently-Asked-Questions.mdx
+!articles/salesforce/how-to/billing.mdx
+!articles/salesforce/how-to/Managing-Carriers-and-Plans.mdx
+!articles/salesforce/how-to/User-Accounts-Guide-Troubleshooting-account-login-issues.mdx
+!articles/salesforce/how-to/Troubleshooting-MFA-Login-Issues-and-Account-Lockouts-in-Elation-EHR.mdx
+!articles/salesforce/how-to/Troubleshooting-ePrescribing-Errors-for-Regular-Medications-in-Elation-EHR.mdx
+
+# --- Whitelist: pages linked from index.mdx cards ---
+!articles/salesforce/how-to/Viewing-results-from-lab-interfaces.mdx
+!articles/salesforce/how-to/Actioning-on-documents-within-the-Fax-Inbox.mdx
+!articles/salesforce/how-to/managing-user-accounts.mdx
+!articles/salesforce/how-to/adding-a-second-practice-location.mdx
+!articles/salesforce/how-to/CMS165v13-Controlling-High-Blood-Pressure-MIPS-2025.mdx
+!articles/salesforce/how-to/Best-Practices-Guide-value-based-payment-programs.mdx
+!articles/salesforce/how-to/Elation-Dock-Health-Integration-Guide.mdx
+!articles/salesforce/how-to/Troubleshooting-Outbound-Fax-Failures-in-Elation-EHR.mdx

@@ -1,0 +1,183 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "name": "Elation Help Center",
+  "description": "Help center documentation for Elation EHR — clinical workflows, billing, scheduling, prescriptions, and practice management.",
+  "theme": "maple",
+  "logo": {
+    "light": "/static/img/elation-logo.svg",
+    "dark": "/static/img/elation-logo.svg",
+    "href": "https://www.elationhealth.com"
+  },
+  "favicon": "/static/img/elation-logo.svg",
+  "colors": {
+    "primary": "#1c94bc",
+    "light": "#2980b9",
+    "dark": "#1c94bc"
+  },
+  "search": {
+    "prompt": "Search help articles..."
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "EHR Login",
+        "href": "https://app.elationemr.com"
+      },
+      {
+        "label": "System Status",
+        "href": "https://elation.status.io"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Contact Support",
+      "href": "https://help.elationemr.com/s/contactsupport"
+    }
+  },
+  "footer": {
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/elation-health",
+      "x": "https://x.com/elationhealth",
+      "youtube": "https://www.youtube.com/@ElationHealth"
+    },
+    "links": [
+      {
+        "header": "Product",
+        "items": [
+          {
+            "label": "EHR",
+            "href": "https://www.elationhealth.com/ehr"
+          },
+          {
+            "label": "Elation Billing",
+            "href": "https://www.elationhealth.com/elation-billing"
+          },
+          {
+            "label": "Note Assist (AI)",
+            "href": "https://www.elationhealth.com/note-assist"
+          }
+        ]
+      },
+      {
+        "header": "Resources",
+        "items": [
+          {
+            "label": "API Reference",
+            "href": "https://docs.elationhealth.com/reference/introduction"
+          },
+          {
+            "label": "FHIR API",
+            "href": "https://elationfhir.readme.io/reference/getting-started-with-standardized-api"
+          },
+          {
+            "label": "Hosted Database",
+            "href": "https://elationhdb.readme.io/reference/what-is-the-hosted-database"
+          }
+        ]
+      },
+      {
+        "header": "Company",
+        "items": [
+          {
+            "label": "About Us",
+            "href": "https://www.elationhealth.com/about-us"
+          },
+          {
+            "label": "Contact Support",
+            "href": "https://help.elationemr.com/s/contactsupport"
+          },
+          {
+            "label": "System Status",
+            "href": "https://elation.status.io"
+          }
+        ]
+      }
+    ]
+  },
+  "navigation": {
+    "dropdowns": [
+      {
+        "dropdown": "Help Center",
+        "icon": "book",
+        "description": "Guides and tutorials for Elation EHR",
+        "groups": [
+          {
+            "group": "Home",
+            "pages": [
+              "index"
+            ]
+          },
+          {
+            "group": "Getting Started",
+            "icon": "book",
+            "pages": [
+              "articles/salesforce/feature-description/Elation-EHR-Quick-Start-Training-Resources",
+              "articles/salesforce/how-to/administrative-training-series---individual-videos",
+              "articles/salesforce/how-to/clinical-training-series---individual-videos",
+              "articles/salesforce/feature-description/Blue-Navigation-Bar",
+              "articles/salesforce/feature-description/elation-go-the-mobile-app-for-practices"
+            ]
+          },
+          {
+            "group": "Patient Chart",
+            "icon": "user",
+            "pages": [
+              "articles/salesforce/how-to/Patient-Chart-Guide-Searching-for-patient-charts",
+              "articles/salesforce/how-to/Patient-Chart-Guide-Creating-a-new-patient-chart",
+              "articles/salesforce/how-to/Patient-Demographics-Guide",
+              "articles/salesforce/how-to/clinical-profile-record-patient-medical-history",
+              "articles/salesforce/how-to/Patient-Forms-Guide"
+            ]
+          },
+          {
+            "group": "Documentation & AI",
+            "icon": "file-text",
+            "pages": [
+              "articles/salesforce/how-to/Best-practices-for-documenting-a-patient-encounter",
+              "articles/salesforce/how-to/Note-Assist-Guide-Using-Note-Assist",
+              "articles/salesforce/how-to/elation-visit-note-templates",
+              "articles/salesforce/feature-description/Elation-Note"
+            ]
+          },
+          {
+            "group": "Prescriptions",
+            "icon": "pill",
+            "pages": [
+              "articles/salesforce/how-to/managing-electronic-prescriptions",
+              "articles/salesforce/how-to/how-to-complete-the-epcs-sign-up-process",
+              "articles/salesforce/how-to/medication-history"
+            ]
+          },
+          {
+            "group": "Calendar & Scheduling",
+            "icon": "calendar",
+            "pages": [
+              "articles/salesforce/how-to/how-to-use-elation-calendar",
+              "articles/salesforce/how-to/calendar-and-booking-settings",
+              "articles/salesforce/how-to/appointment-reminders"
+            ]
+          },
+          {
+            "group": "Billing",
+            "icon": "dollar-sign",
+            "pages": [
+              "articles/salesforce/how-to/Billing-Guide-Frequently-Asked-Questions",
+              "articles/salesforce/how-to/billing",
+              "articles/salesforce/how-to/Managing-Carriers-and-Plans"
+            ]
+          }
+        ]
+      },
+      {
+        "dropdown": "Troubleshooting",
+        "icon": "circle-question",
+        "description": "Fix common issues with Elation EHR",
+        "pages": [
+          "articles/salesforce/how-to/User-Accounts-Guide-Troubleshooting-account-login-issues",
+          "articles/salesforce/how-to/Troubleshooting-MFA-Login-Issues-and-Account-Lockouts-in-Elation-EHR",
+          "articles/salesforce/how-to/Troubleshooting-ePrescribing-Errors-for-Regular-Medications-in-Elation-EHR"
+        ]
+      }
+    ]
+  }
+}
